@@ -1,0 +1,4 @@
+nimblecache/
+nimbledeps/
+*.exe
+symlink_dep
